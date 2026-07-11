@@ -1,0 +1,28 @@
+@ProductWebApis_HostAddress = http://localhost:5011
+
+GET {{ProductWebApis_HostAddress}}/api/products
+Accept: application/json
+
+###
+GET {{ProductWebApis_HostAddress}}/api/products/1
+Accept: application/json
+
+###
+POST {{ProductWebApis_HostAddress}}/api/products
+Content-Type: application/json
+Accept: application/json
+
+{
+  "id": 2,
+  "name": "Product 2"
+}
+
+###
+PUT {{ProductWebApis_HostAddress}}/api/products/2
+Content-Type: application/json
+Accept: application/json
+
+{
+  "id": 3,
+  "name": "Product 3"
+}
